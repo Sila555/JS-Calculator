@@ -1,0 +1,90 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size:10px;
+}
+
+body{
+    font-size:1.2rem;
+    background-color: #fce4ec;
+     
+}
+.calculator {
+    border: none; 
+    border-radius: 20px; 
+    width: 400px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(255, 255, 255, 0.5); 
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1); 
+    padding: 10px;
+}
+
+.calculator-input{
+    width: 100%;
+    font-size: 4rem;
+    border: none;
+    border-radius: 10px;
+    background-color: #f8d0d0; 
+    color: #444;
+    text-align: right;
+    padding: 20px;
+    margin-bottom: 15px;
+
+}
+button{
+    height: 60px; 
+    background-color: #fff;
+    border-radius: 50%; /* Görseldeki gibi yuvarlak butonlar */
+    border: 1px solid #f3e5f5;
+    font-size: 2.2rem;
+    color: #555;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #fce4ec;
+}
+
+.all-clear {
+    background-color: #e59a9a; 
+    color: white;
+    border: none;
+}
+
+.all-clear:hover {
+    background-color: #d88b8b;
+}
+
+.operator {
+    color: #8d6e63;
+    background-color: #f3e5f5;
+}
+
+.equal-sign {
+    background-color: #c5b3d9; 
+    border: none;
+    color: #fff;
+    grid-row: span 2; 
+    border-radius: 20px;
+    height: 100%;
+    grid-area:2/4/6/5;
+}
+
+.equal-sign:hover {
+    background-color: #b3a2c8;
+}
+
+.calculator-keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 15px;
+    padding: 10px;
+}
